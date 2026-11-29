@@ -1,10 +1,12 @@
-# BPB VPN Desktop
+# NotDev VPN
 
-**A flexible Windows VPN client built on the BPB project.**
+**A Windows desktop VPN client forked from the BPB VPN project.**
 
-BPB VPN Desktop brings BPB's proxy and tunnelling capabilities to Windows through a native desktop interface, with installer and portable distributions.
+NotDev VPN brings the proxy, tunnelling and deployment capabilities of [BPB VPN](https://github.com/bia-pain-bache/BPB-VPN), an Android-focused project, to Windows through a native desktop interface. It is distributed as a Windows installer and a portable application.
 
-> BPB is a networking tool, not a guarantee of access or anonymity. Availability and connection quality depend on your network, server, configuration and local restrictions.
+This is an independent Windows fork maintained by NotDev; it is not an official BPB release. Development has focused on adapting the project for Windows, improving reliability, fixing bugs and refining the desktop experience.
+
+> VPN availability, connection quality and privacy depend on your network, server, configuration and local restrictions. No VPN can guarantee anonymity or uninterrupted access.
 
 ## Features
 
@@ -48,8 +50,10 @@ Get the latest Windows release from the [Releases page](https://github.com/NottD
 - **Setup** — the standard Windows installer.
 - **Portable** — the application bundle, which can run without a conventional installation.
 
-## Credits and license
+## Credits and acknowledgements
 
-BPB VPN Desktop is based on the BPB project and its open-source ecosystem. Please refer to the licenses and notices shipped with the application for the applicable terms.
+NotDev VPN is a Windows desktop fork of [BPB VPN](https://github.com/bia-pain-bache/BPB-VPN). Sincere thanks to the BPB project and its contributors for creating and maintaining the original project and for making this work possible.
 
-For bug reports and feature requests, use the [Releases repository issue tracker](https://github.com/NottDevv/BPB-VPN-Desktop/issues).
+Thanks also to the maintainers of the open-source projects and data sources used by this application. Please refer to the licenses and notices shipped with the application for applicable license terms.
+
+For bug reports and feature requests, use the [NotDev VPN issue tracker](https://github.com/NottDevv/BPB-VPN-Desktop/issues).
