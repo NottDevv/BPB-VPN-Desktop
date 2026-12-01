@@ -50,6 +50,19 @@ Get the latest Windows release from the [Releases page](https://github.com/NottD
 - **Setup** — the standard Windows installer.
 - **Portable** — the application bundle, which can run without a conventional installation.
 
+## Windows editions
+
+NotDev VPN is available in two Windows editions:
+
+- **With Firefox VPN** — includes the integrated Firefox VPN connection option, in addition to the standard NotDev VPN features.
+- **Without Firefox VPN** — the standard, lighter edition without the Firefox VPN integration.
+
+Both editions share the same core desktop experience and the usual Windows connection options. Choose the edition that matches whether you want Firefox VPN built into the app.
+
+### About Firefox VPN
+
+The Firefox VPN integration adds a dedicated connection workflow based on the Firefox VPN service. It lets you manage your Firefox VPN account, choose an available region and view region latency from within NotDev VPN. You can also configure the Remote DNS and dashboard port, and optionally create and use a private Cloudflare Worker relay to help establish the connection. Worker deployment is initiated by the user and uses their own Cloudflare account. Availability and performance depend on the Firefox VPN service, account eligibility, region and network conditions.
+
 ## Credits and acknowledgements
 
 NotDev VPN is a Windows desktop fork of [BPB VPN](https://github.com/bia-pain-bache/BPB-VPN). Sincere thanks to the BPB project and its contributors for creating and maintaining the original project and for making this work possible.
